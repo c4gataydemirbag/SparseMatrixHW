@@ -1,0 +1,38 @@
+
+Input: 2D matrix[m][n], rows m, columns n Output: Sparse matrix representation
+1. BEGIN
+2. Initialize counter = 0
+3. FOR 10 to m-1 DO
+4.
+5.
+5.
+7.
+B.
+FOR 10 to n-1 DO
+IF matrix[1][1] # 0 THEN
+counter
+ENDIF
+counter + 1
+ENDFOR
+9. ENDFOR
+10. CREATE sparse_array[counter] of type SparseElement 11. SET index = 0
+12. FOR 1 = 0 to m-1 DO
+FOR j = 0 to n-1 DO
+IF matrix[i][j] = 0 THEN
+sparse_array[index].row = i sparse_array[index].column= j
+sparse_array[index].value = matrix[i][j]
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+ENDIF
+20.
+ENDFOR
+21.
+ENDFOR
+index = index + 1
+22. RETURN sparse_array
+23. END
